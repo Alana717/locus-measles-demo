@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корь — учебный прототип</title>
+  <style>
+    /* Цвет акцента можно изменить здесь. */
+    :root { --accent: #185f6a; --text: #203239; --border: #cbd9dc; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: #f3f6f7;
+      font: 16px/1.6 Arial, sans-serif;
+    }
+    header, main, footer { max-width: 1040px; margin: auto; padding: 24px; }
+    header { padding-top: 40px; }
+    .label { color: var(--accent); font-weight: bold; margin-bottom: 8px; }
+    h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.2; margin: 0 0 20px; }
+    h2 { font-size: 22px; line-height: 1.35; margin: 0 0 12px; }
+    h3 { font-size: 18px; margin: 0 0 12px; }
+    p { margin: 0 0 12px; }
+    .notice { padding: 12px 16px; border-left: 4px solid var(--accent); background: #e4eff0; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card, .map { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+    .card p:last-child { margin-bottom: 0; }
+    .map { margin-top: 24px; min-height: 190px; }
+    .placeholder { color: #536970; }
+    footer { color: #536970; padding-top: 8px; }
+    @media (max-width: 720px) {
+      .cards { grid-template-columns: 1fr; }
+      header, main, footer { padding-left: 16px; padding-right: 16px; }
+      .card, .map { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="label"></p>
+    <h1>Система оценки и прогнозирования эпидемиологического риска кори</h1>
+    <!-- Перепишите описание своими словами, сохранив смысл проекта. -->
+    <p>Мы разрабатываем сервис, который поможет специалистам просматривать показатели
+      заболеваемости и прогноз риска регистрации случаев кори по территориям Московской области.</p>
+    <p class="notice">Учебный прототип. Данные и прогнозы пока не подключены.</p>
+  </header>
+  <main>
+    <section aria-labelledby="territory-heading">
+      <h2 id="territory-heading">Сведения по территории</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Территория и период</h3>
+          <p>Территория: не выбрана.</p>
+          <p>Период: не выбран.</p>
+        </article>
+        <article class="card">
+          <h3>Заболеваемость корью</h3>
+          <p class="placeholder">Пока нет данных.</p>
+        </article>
+        <article class="card">
+          <h3>Прогноз риска</h3>
+          <p class="placeholder">Пока не рассчитан.</p>
+        </article>
+      </div>
+    </section>
+    <section class="map" aria-labelledby="map-heading">
+      <h2 id="map-heading">Карта</h2>
+      <p>Здесь будет интерактивная карта Московской области.</p>
+      <p class="placeholder">На текущем этапе показано место для будущего элемента интерфейса.</p>
+    </section>
+    <!-- Добавьте здесь свой раздел «Что будет на карте» с тремя пунктами. -->
+  </main>
+  <footer>
+    <!-- После первой публикации замените 0.1 на 0.2 и проверьте обновление сайта. -->
+    <p>Версия страницы: 0.1</p>
+  </footer>
+</body>
+</html>
